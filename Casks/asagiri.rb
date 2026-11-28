@@ -1,9 +1,9 @@
 cask "asagiri" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.16"
-  sha256 arm:   "fa55a7cfb222aea5d4b9990d5c151712874166b53533fb5eb9c488685f5badcc",
-         intel: "4f2d31d9ba858628b57816973409022a4a20cdf3a52873f84ba2108b6ada407c"
+  version "0.1.17"
+  sha256 arm:   "b8c840249ca240b1b434b7502302f0d8d919b1780d4ff045425807b69014d3f2",
+         intel: "5f2afbd29b2209081de8d06b9abfab0ecf2c17bab0b770231b81427f8a94d80c"
 
   url "https://github.com/AndreKurait/asagiri/releases/download/v#{version}/Asagiri-#{version}-#{arch}.dmg"
   name "Asagiri"

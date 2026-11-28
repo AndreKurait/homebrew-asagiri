@@ -1,19 +1,19 @@
 {
   "repository": "AndreKurait/asagiri",
-  "version": "0.1.16",
-  "tag": "v0.1.16",
-  "commit": "f4686c5daf8b411a6255b61905bb9f8398f0604a",
+  "version": "0.1.17",
+  "tag": "v0.1.17",
+  "commit": "306d7f337406e9c74c8beace23f137e47bab9cd7",
   "downloads": {
     "arm64": {
-      "url": "https://github.com/AndreKurait/asagiri/releases/download/v0.1.16/Asagiri-0.1.16-arm64.dmg",
-      "sha256": "fa55a7cfb222aea5d4b9990d5c151712874166b53533fb5eb9c488685f5badcc"
+      "url": "https://github.com/AndreKurait/asagiri/releases/download/v0.1.17/Asagiri-0.1.17-arm64.dmg",
+      "sha256": "b8c840249ca240b1b434b7502302f0d8d919b1780d4ff045425807b69014d3f2"
     },
     "x86_64": {
-      "url": "https://github.com/AndreKurait/asagiri/releases/download/v0.1.16/Asagiri-0.1.16-x86_64.dmg",
-      "sha256": "4f2d31d9ba858628b57816973409022a4a20cdf3a52873f84ba2108b6ada407c"
+      "url": "https://github.com/AndreKurait/asagiri/releases/download/v0.1.17/Asagiri-0.1.17-x86_64.dmg",
+      "sha256": "5f2afbd29b2209081de8d06b9abfab0ecf2c17bab0b770231b81427f8a94d80c"
     }
   },
-  "publication_commit": "f4686c5daf8b411a6255b61905bb9f8398f0604a",
-  "publication_run": "46088845900",
+  "publication_commit": "306d7f337406e9c74c8beace23f137e47bab9cd7",
+  "publication_run": "46186197634",
   "verified_month": "2026-11"
 }
